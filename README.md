@@ -23,19 +23,24 @@ Each agent has its own role, goal, and personality, passing its output to the ne
 ## 🚀 Setup
 1. Clone the repo:
 ```bash
-   git clone https://github.com/saeedengai/linkedin-post-generator.git
-   cd linkedin-post-generator
+   git clone https://github.com/saeedengai/Multi-Agents-Workflow.git
+   cd Multi-Agents-Workflow
 ```
 2. Create and activate a virtual environment:
 ```bash
    python -m venv multi_agent_env
-   multi_agent_env\Scripts\activate
+   multi_agent_env\Scripts\activate          # Windows
+   source multi_agent_env/bin/activate       # macOS or Linux
 ```
 3. Install dependencies:
 ```bash
    pip install -r requirements.txt
 ```
-4. Create a `.env` file in the project root:
+4. Create a `.env` file in the project root with your own keys:
+```
+   GEMINI_API_KEY=your-gemini-key
+   SERPER_API_KEY=your-serper-key
+```
 (Free Gemini key: aistudio.google.com · Free Serper key: serper.dev)
 
 ## ▶️ Usage
